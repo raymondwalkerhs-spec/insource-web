@@ -14,15 +14,19 @@
           var t = localStorage.getItem('insource-theme') || localStorage.getItem('insource.theme') || 'insource';
           document.documentElement.setAttribute('data-theme', t);
           document.documentElement.setAttribute('data-insource-theme', t);
+          var ui = localStorage.getItem('insource-ui');
+          if (ui !== 'classic' && ui !== 'modern') ui = 'modern';
+          document.documentElement.setAttribute('data-ui', ui);
         } catch (e) {
           document.documentElement.setAttribute('data-theme', 'insource');
+          document.documentElement.setAttribute('data-ui', 'modern');
         }
       })();
     </script>
-    <script type="module" crossorigin src="/insource-web/assets/index-CY0P0t8t.js"></script>
-    <link rel="stylesheet" crossorigin href="/insource-web/assets/index-D8Y3gnGW.css">
+    <script type="module" crossorigin src="/insource-web/assets/index-es_Hcml8.js"></script>
+    <link rel="stylesheet" crossorigin href="/insource-web/assets/index-DXzjst_t.css">
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
